@@ -5,3 +5,4 @@ data/raw/jensenlab/mentions/human_textmining_mentions.tsv
 data/raw/jensenlab/mentions/mouse_textmining_mentions.tsv
 data/raw/jensenlab/mentions/rat_textmining_mentions.tsv
 data/raw/jensenlab/pubtator_counts.tsv
+__pycache__/
