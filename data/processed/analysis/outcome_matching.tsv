@@ -22,31 +22,32 @@ binding partners	new small-scale partners	TLK2	Kinase	mid	2019	2023	12	0	1	0.571
 binding partners	new small-scale partners	TTBK2	Kinase	high	2020	2023	0	0	0	0.571	0.677	12	Kinase
 binding partners	new small-scale partners	TTYH1	Ion channel	mid	2023	2023	0	0	0	0.036	0.112	9	Ion channel
 binding partners	new small-scale partners	VRK2	Kinase	high	2020	2023	6	0	1	0.571	0.677	12	Kinase
-role / mechanism / location	new experimental GO terms	ADGRF5	GPCR	mid	2021	2024	0	0	0	0.158	0.013	7	GPCR
-role / mechanism / location	new experimental GO terms	CACNA2D2	Ion channel	high	2022	2024	0	0	0	0.0	0.056	18	any family
+role / mechanism / location	new experimental GO terms	ADGRF5	GPCR	mid	2021	2024	0	0	0	0.167	0.014	7	GPCR
+role / mechanism / location	new experimental GO terms	CACNA2D2	Ion channel	high	2022	2024	0	0	0	0.0	0.059	17	any family
 role / mechanism / location	new experimental GO terms	CACNA2D3	Ion channel	mid	2022	2024	0	0	0	0.0	0.008	13	any family
-role / mechanism / location	new experimental GO terms	CACNA2D4	Ion channel	high	2019	2024	0	0	0	0.0	0.164	18	any family
-role / mechanism / location	new experimental GO terms	CACNB1	Ion channel	low	2019	2024	0	0	0	0.0	0.025	9	Ion channel
+role / mechanism / location	new experimental GO terms	CACNA2D4	Ion channel	high	2019	2024	0	0	0	0.0	0.173	17	any family
+role / mechanism / location	new experimental GO terms	CACNB1	Ion channel	low	2019	2024	0	0	0	0.0	0.026	9	Ion channel
 role / mechanism / location	new experimental GO terms	CALHM5	Ion channel	low	2020	2024	0	0	0	0.0	0.015	9	Ion channel
 role / mechanism / location	new experimental GO terms	CALHM6	Ion channel	mid	2022	2024	0	0	0	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	CDC42BPG	Kinase	low	2021	2024	0	0	0	0.0	0.101	19	any family
 role / mechanism / location	new experimental GO terms	CDKL1	Kinase	low	2021	2024	0	0	0	0.0	0.101	19	any family
-role / mechanism / location	new experimental GO terms	CLCA4	Ion channel	high	2021	2024	0	0	0	0.0	0.056	18	any family
+role / mechanism / location	new experimental GO terms	CLCA4	Ion channel	high	2021	2024	0	0	0	0.0	0.059	17	any family
 role / mechanism / location	new experimental GO terms	CLIC6	Ion channel	mid	2022	2024	1	1	1	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	CLK3	Kinase	mid	2021	2024	0	0	0	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	DYRK1B	Kinase	high	2021	2024	0	0	0	0.0	0.01	10	Kinase
 role / mechanism / location	new experimental GO terms	DYRK2	Kinase	high	2021	2024	1	0	1	0.0	0.01	10	Kinase
-role / mechanism / location	new experimental GO terms	GPR12	GPCR	low	2019	2024	0	0	0	0.263	0.41	6	GPCR
-role / mechanism / location	new experimental GO terms	GPR135	GPCR	high	2022	2024	0	0	0	0.158	0.14	6	GPCR
-role / mechanism / location	new experimental GO terms	GPR162	GPCR	mid	2020	2024	0	0	0	0.211	0.018	7	GPCR
-role / mechanism / location	new experimental GO terms	GPR171	GPCR	low	2021	2024	0	0	0	0.158	0.265	6	GPCR
-role / mechanism / location	new experimental GO terms	GPR31	GPCR	mid	2020	2024	0	0	0	0.211	0.018	7	GPCR
-role / mechanism / location	new experimental GO terms	GPR63	GPCR	low	2022	2024	0	0	0	0.158	0.265	6	GPCR
-role / mechanism / location	new experimental GO terms	GPR68	GPCR	high	2019	2024	1	0	1	0.263	0.285	6	GPCR
-role / mechanism / location	new experimental GO terms	GPR75	GPCR	low	2023	2024	0	0	0	0.105	0.26	6	GPCR
-role / mechanism / location	new experimental GO terms	GPRC5B	GPCR	mid	2021	2024	1	0	1	0.158	0.013	7	GPCR
-role / mechanism / location	new experimental GO terms	GRID1	Ion channel	high	2021	2024	6	0	1	0.0	0.056	18	any family
-role / mechanism / location	new experimental GO terms	KCNAB2	Ion channel	high	2020	2024	0	0	0	0.0	0.108	18	any family
+role / mechanism / location	new experimental GO terms	GPR12	GPCR	low	2019	2024	0	0	0	0.278	0.411	6	GPCR
+role / mechanism / location	new experimental GO terms	GPR135	GPCR	high	2022	2024	0	0	0	0.167	0.16	5	GPCR
+role / mechanism / location	new experimental GO terms	GPR162	GPCR	mid	2020	2024	0	0	0	0.222	0.018	7	GPCR
+role / mechanism / location	new experimental GO terms	GPR171	GPCR	low	2021	2024	0	0	0	0.167	0.265	6	GPCR
+role / mechanism / location	new experimental GO terms	GPR31	GPCR	mid	2020	2024	0	0	0	0.222	0.018	7	GPCR
+role / mechanism / location	new experimental GO terms	GPR63	GPCR	low	2022	2024	0	0	0	0.167	0.265	6	GPCR
+role / mechanism / location	new experimental GO terms	GPR68	GPCR	high	2019	2024	1	0	1	0.278	0.327	5	GPCR
+role / mechanism / location	new experimental GO terms	GPR75	GPCR	low	2023	2024	0	0	0	0.111	0.26	6	GPCR
+role / mechanism / location	new experimental GO terms	GPRC5B	GPCR	mid	2021	2024	1	0	1	0.167	0.014	7	GPCR
+role / mechanism / location	new experimental GO terms	GRID1	Ion channel	high	2021	2024	6	0	1	0.0	0.059	17	any family
+role / mechanism / location	new experimental GO terms	HCAR1	GPCR	high	2020	2024	0	0	0	0.222	0.309	5	GPCR
+role / mechanism / location	new experimental GO terms	KCNAB2	Ion channel	high	2020	2024	0	0	0	0.0	0.114	17	any family
 role / mechanism / location	new experimental GO terms	KCNG4	Ion channel	mid	2022	2024	0	0	0	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	KCNK12	Ion channel	low	2023	2024	0	0	0	0.0	0.007	9	Ion channel
 role / mechanism / location	new experimental GO terms	KCNN1	Ion channel	mid	2023	2024	0	0	0	0.0	0.005	13	any family
@@ -54,18 +55,18 @@ role / mechanism / location	new experimental GO terms	MAP3K10	Kinase	mid	2023	20
 role / mechanism / location	new experimental GO terms	MAST3	Kinase	low	2021	2024	0	0	0	0.0	0.101	19	any family
 role / mechanism / location	new experimental GO terms	MAST4	Kinase	mid	2023	2024	0	0	0	0.0	0.005	13	any family
 role / mechanism / location	new experimental GO terms	NEK5	Kinase	low	2020	2024	0	0	0	0.0	0.103	19	any family
-role / mechanism / location	new experimental GO terms	NPY2R	GPCR	high	2019	2024	2	0	1	0.263	0.285	6	GPCR
-role / mechanism / location	new experimental GO terms	NPY5R	GPCR	high	2019	2024	0	0	0	0.263	0.285	6	GPCR
+role / mechanism / location	new experimental GO terms	NPY2R	GPCR	high	2019	2024	2	0	1	0.278	0.327	5	GPCR
+role / mechanism / location	new experimental GO terms	NPY5R	GPCR	high	2019	2024	0	0	0	0.278	0.327	5	GPCR
 role / mechanism / location	new experimental GO terms	PAK3	Kinase	mid	2020	2024	0	0	0	0.0	0.011	13	any family
 role / mechanism / location	new experimental GO terms	PIP5K1A	Kinase	mid	2021	2024	0	0	0	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	PIP5K1B	Kinase	mid	2023	2024	0	0	0	0.0	0.005	13	any family
 role / mechanism / location	new experimental GO terms	PNCK	Kinase	low	2023	2024	0	0	0	0.0	0.099	19	any family
 role / mechanism / location	new experimental GO terms	PRKACB	Kinase	high	2019	2024	1	0	1	0.118	0.107	10	Kinase
 role / mechanism / location	new experimental GO terms	PRKCQ	Kinase	high	2019	2024	1	0	1	0.118	0.107	10	Kinase
-role / mechanism / location	new experimental GO terms	RIOK2	Kinase	high	2020	2024	0	0	0	0.0	0.013	10	Kinase
-role / mechanism / location	new experimental GO terms	RIOK3	Kinase	mid	2019	2024	0	0	0	0.118	0.085	13	any family
+role / mechanism / location	new experimental GO terms	RIOK2	Kinase	high	2020	2024	0	0	0	0.0	0.014	10	Kinase
+role / mechanism / location	new experimental GO terms	RIOK3	Kinase	mid	2019	2024	0	0	0	0.118	0.086	13	any family
 role / mechanism / location	new experimental GO terms	STK17A	Kinase	mid	2020	2024	0	0	0	0.0	0.011	13	any family
-role / mechanism / location	new experimental GO terms	TAAR2	GPCR	mid	2023	2024	0	0	0	0.105	0.009	7	GPCR
+role / mechanism / location	new experimental GO terms	TAAR2	GPCR	mid	2023	2024	0	0	0	0.111	0.009	7	GPCR
 role / mechanism / location	new experimental GO terms	TMEM38B	Ion channel	mid	2021	2024	0	0	0	0.0	0.008	13	any family
 role / mechanism / location	new experimental GO terms	TSSK6	Kinase	high	2019	2024	0	0	0	0.118	0.107	10	Kinase
 role / mechanism / location	new experimental GO terms	TTYH1	Ion channel	mid	2023	2024	0	0	0	0.0	0.005	13	any family

@@ -19,10 +19,13 @@
 - NIH RePORTER and ExPORTER: https://reporter.nih.gov
 
 ## Steps
-1. Install Python 3.12 and matplotlib (3.6.3 or newer).
-2. Run the scripts in order, 01 to 17 (lettered scripts such as 12b
-   come after their number). Scripts that call NIH or NCBI services
-   take your email: python <script>.py --email you@example.org
+1. Install Python 3.12, matplotlib (3.6.3 or newer) and openpyxl.
+2. Run the scripts in order, 01 to 18. Lettered scripts come after
+   their number (12b after 12, 17b and 17c after 17). Scripts that call
+   NIH or NCBI services take your email:
+   python <script>.py --email you@example.org
+3. Script 18 writes the supplementary tables to
+   results/tables/supplementary_tables.xlsx.
 
 The data/raw/ files are the exact versions used in the paper. Rerunning
 the download steps fetches newer versions and may change counts slightly.

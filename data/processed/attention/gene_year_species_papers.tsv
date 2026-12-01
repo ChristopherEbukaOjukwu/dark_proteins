@@ -41079,7 +41079,7 @@ HCAR1	HGNC:4532	2021	pig	one-to-one	2	0
 HCAR1	HGNC:4532	2021	rat	one-to-one	65	0
 HCAR1	HGNC:4532	2021	rat	weak	1	0
 HCAR1	HGNC:4532	2022	human	same gene	170	0
-HCAR1	HGNC:4532	2022	mouse	one-to-one	138	0
+HCAR1	HGNC:4532	2022	mouse	one-to-one	138	1
 HCAR1	HGNC:4532	2022	pig	one-to-one	5	0
 HCAR1	HGNC:4532	2022	rat	one-to-one	59	0
 HCAR1	HGNC:4532	2022	zebrafish	weak	1	0

@@ -1,0 +1,33 @@
+analysis	comparison	family	measure	test	n1	n2	group1	group2	effect	range_95	p	p_adj	adjusted_within
+H. Least-studied genes	Bottom quarter vs the rest, 2018 list	All	Funded share, bottom quarter of the Jensen score to 2017 vs the rest (cut at 4.44)	Fisher exact	81	243	18/81 (22%)	80/243 (33%)	-10.7 points	-20.5 to +0.9	0.0715	0.143	2 bottom-quarter tests
+H. Least-studied genes	Bottom quarter vs the rest, 2018 list	All	Funded share, bottom quarter of the PubTator score to 2017 vs the rest (cut at 2.89)	Fisher exact	82	246	21/82 (26%)	77/246 (31%)	-5.7 points	-15.9 to +6.0	0.403	0.403	2 bottom-quarter tests
+I. Institutions	IDG R03 awards vs all new NIH R03s, same years	All	Share of awards at institutions outside the top 100 by NIH funding	Exact binomial, two-sided	82		17/82 (21%)	41.4% of all new R03s	-20.7 points		0.000111		
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	Jensen score	Spearman correlation (descriptive)	324				rho = 0.86				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	PubTator score	Spearman correlation (descriptive)	328				rho = 0.88				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	R01 grants	Spearman correlation (descriptive)	328				rho = 0.28				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	Focused papers	Spearman correlation (descriptive)	326				rho = 0.87				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	NIH grants	Spearman correlation (descriptive)	328				rho = 0.44				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	Small-scale interaction partners	Spearman correlation (descriptive)	328				rho = 0.36				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	Informative experimental GO terms	Spearman correlation (descriptive)	328				rho = 0.13				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	Compounds tested	Spearman correlation (descriptive)	328				rho = 0.80				
+J. Stability of rank	Before (2013-2017) vs after 2018, 2018 list	All	PDB structures	Spearman correlation (descriptive)	328				rho = 0.28				
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: None (all genes)	Regression on log10 scale	12	308			Removed +22.2% vs expected	+8.5% to +37.7%	0.000941		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: CDK12	Regression on log10 scale	11	308			Removed +17.6% vs expected	+3.9% to +32.9%	0.00997		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: CDK13	Regression on log10 scale	11	308			Removed +22.9% vs expected	+8.6% to +39.2%	0.00111		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: DYRK2	Regression on log10 scale	11	308			Removed +24.7% vs expected	+10.2% to +41.1%	0.000481		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: LTK	Regression on log10 scale	11	308			Removed +25.5% vs expected	+10.9% to +42.0%	0.000327		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: MARK3	Regression on log10 scale	11	308			Removed +25.4% vs expected	+10.9% to +41.9%	0.000323		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: MRGPRX2	Regression on log10 scale	11	308			Removed +15.4% vs expected	+2.0% to +30.4%	0.0224		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: MRGPRX4	Regression on log10 scale	11	308			Removed +14.4% vs expected	+1.2% to +29.4%	0.0312		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: NEK9	Regression on log10 scale	11	308			Removed +24.2% vs expected	+9.7% to +40.5%	0.000615		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: PHKG1	Regression on log10 scale	11	308			Removed +25.0% vs expected	+10.4% to +41.4%	0.000425		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: PIP4K2C	Regression on log10 scale	11	308			Removed +23.4% vs expected	+9.0% to +39.7%	0.000924		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: RIOK2	Regression on log10 scale	11	308			Removed +22.6% vs expected	+8.3% to +38.8%	0.00131		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: STK17B	Regression on log10 scale	11	308			Removed +25.7% vs expected	+11.1% to +42.2%	0.000284		
+K. Leave-one-out, 2022 removals	Removed vs stayed, 2021 to 2022	All	Jensen end level, allowing for start and family. Left out: MRGPRX2 and MRGPRX4	Regression on log10 scale	10	308			Removed +6.5% vs expected	-6.1% to +20.9%	0.326		
+G. Findings matched to later items	Genes with a structure finding	All	New PDB entries	Exact Poisson-binomial, observed vs expected	3				2 genes with a new item vs 0.76 expected (0.87 from family alone)		0.158	0.316	4 matched checks
+G. Findings matched to later items	Genes with a new ligand finding	All	New compounds tested	Exact Poisson-binomial, observed vs expected	9				9 genes with a new item vs 7.98 expected (8.36 from family alone)		0.603	0.726	4 matched checks
+G. Findings matched to later items	Genes with a binding partners finding	All	New small-scale partners	Exact Poisson-binomial, observed vs expected	11				5 genes with a new item vs 4.14 expected (4.32 from family alone)		0.726	0.726	4 matched checks
+G. Findings matched to later items	Genes with a role / mechanism / location finding	All	New experimental GO terms	Exact Poisson-binomial, observed vs expected	49				8 genes with a new item vs 4.3 expected (3.3 from family alone)		0.0538	0.215	4 matched checks
+L. Sensitivity of the finding labels	Finding vs no finding, funded genes on the 2018 list	All	Joint test of 9 measures, labels as set	Permutation, 10,000 label shuffles	61	37			mean P(finding higher) = 0.565		0.0332		
+L. Sensitivity of the finding labels	Finding vs no finding, funded genes on the 2018 list	All	Joint test of 9 measures, 4 borderline labels set to no (ADGRF5, DYRK2, GPR88, KCNN1)	Permutation, 10,000 label shuffles	57	41			mean P(finding higher) = 0.548		0.117		

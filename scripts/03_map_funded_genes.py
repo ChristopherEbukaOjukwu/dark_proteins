@@ -57,6 +57,7 @@ AWARD_FIX = {
     "TR004204": [],                                # blank; gene never named (CLCC1 only inferred)
     "TR003700": [],                                # "PKA-C"; isoforms never named (only inferred)
     "TR002929": ["NPY2R", "NPY5R"],                # IDG list says NPY2R, NPY4R; abstract says "Y2 and Y5 receptors"
+    "TR003313": ["HCAR1"],                         # IDG list says HCAR3; title, abstract and outcome are about HCAR1
 }
 
 
